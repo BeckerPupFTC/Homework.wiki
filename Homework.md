@@ -1,4 +1,4 @@
-Welcome to the Homework wiki!
+Welcome to the Homework wiki for 9/22/2015!
 
 Lt Data : Create Flier
 
